@@ -1,0 +1,71 @@
+.pokeCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(45deg, #ff7e7e, #d35252);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    width: 200px;
+}
+
+.pokeImg {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.pokeName {
+    font-size: 18px;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+
+    padding: 6px 14px;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.25),
+        rgba(255,255,255,0.05)
+    );
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    color: #fff;
+
+    box-shadow: 
+        0 4px 15px rgba(0,0,0,0.2),
+        inset 0 1px 1px rgba(255,255,255,0.3);
+}
+
+.pokeName:hover {
+    border: 1px solid rgba(255,255,255,0.5);
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.pokeInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.pokeTypes {
+    color: #ccc;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 12px;
+    text-transform: capitalize;
+}
+
+.pokeExp {
+    color: #eee;
+   
+    border-radius: 5px;
+    
+    font-size: 13px;
+}
