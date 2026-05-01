@@ -20,10 +20,10 @@
 
 This project uses the [PokéAPI](https://pokeapi.co/) - a free and open Pokémon API.
 
-Repo:
+Repo: https://bit.ly/3OE4Q8J
 
 **Made with ❤️ for Pokémon lovers!** 🌟
 
 ## Preview
-![](pokedex.gif)
+[](pokedex.gif)
 
