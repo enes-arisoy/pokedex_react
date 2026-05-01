@@ -25,5 +25,5 @@ Repo: https://bit.ly/3OE4Q8J
 **Made with ❤️ for Pokémon lovers!** 🌟
 
 ## Preview
-[](pokedex.gif)
+![](pokedex.gif)
 
